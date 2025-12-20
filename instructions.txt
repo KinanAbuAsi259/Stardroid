@@ -1,0 +1,20 @@
+how to initialize react& next.js project in vs code for windows, or open a recent project? where should I run it?
+ what's the project structure? and where can I connect with database?
+ this is Home.jsx page:
+ import Hero from '../components/Hero'
+import Portfolio from '../components/Portfolio'
+import About from '../components/About'
+import Contact from '../components/Contact'
+
+const Home = () => {
+    return (
+        <>
+            <Hero />
+            <Portfolio />
+            <About />
+            <Contact />
+        </>
+    )
+}
+
+export default Home
